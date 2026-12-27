@@ -30,6 +30,10 @@ npm run lint
 npm test
 ```
 
+## Deploy to Cloudflare Pages
+
+This MVP uses Next.js static export. Set the Cloudflare Pages framework preset to **Next.js (Static HTML Export)**, the build command to `npx next build`, and the build output directory to `out`. Do not use `.next` as the output directory; it contains internal build cache files that Pages should not upload. The app's current pages use browser-local demo data and do not require a server runtime.
+
 ## Routes
 
 - `/` — landing page
