@@ -32,7 +32,7 @@ npm test
 
 ## Deploy to Cloudflare Pages
 
-This MVP uses Next.js static export. Set the Cloudflare Pages framework preset to **Next.js (Static HTML Export)**, the build command to `npx next build`, and the build output directory to `out`. Do not use `.next` as the output directory; it contains internal build cache files that Pages should not upload. The app's current pages use browser-local demo data and do not require a server runtime.
+This MVP uses Next.js static export. The Pages output directory is declared as `./out` in `wrangler.jsonc`; use the **Next.js (Static HTML Export)** preset with build command `npx next build`. Do not use `.next` as the output directory; it contains internal build cache files that Pages should not upload. The app's current pages use browser-local demo data and do not require a server runtime.
 
 ## Routes
 
