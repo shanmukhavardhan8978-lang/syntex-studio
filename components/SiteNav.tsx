@@ -1,0 +1,4 @@
+"use client";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+export default function SiteNav(){ const path=usePathname(); return <header className="shell"><nav className="nav" aria-label="Main navigation"><Link href="/" className="brand"><span className="brand-mark">&gt;_</span> syntax studio</Link><div className="nav-links"><Link className={path==='/courses'?'active':''} href="/courses">Courses</Link><Link className={path==='/dashboard'?'active':''} href="/dashboard">Dashboard</Link><Link className={path==='/profile'?'active':''} href="/profile">Profile</Link></div><div className="nav-actions"><Link href="/dashboard" className="button button-ghost">Sign in</Link><Link href="/courses" className="button button-primary">Start learning</Link></div></nav></header>; }
